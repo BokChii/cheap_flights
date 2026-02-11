@@ -1,0 +1,329 @@
+.flight-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.flight-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.flight-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+  position: relative;
+}
+
+.source-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.4rem 0.8rem;
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+  color: white;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.price-section {
+  flex: 1;
+}
+
+.flight-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.price-breakdown {
+  margin: 0.75rem 0;
+  padding: 0.75rem;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid #007bff;
+}
+
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.price-item:last-child {
+  margin-bottom: 0;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #dee2e6;
+}
+
+.price-label {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.price-value {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.price-value.price-total {
+  font-size: 1rem;
+  color: #007bff;
+  font-weight: 700;
+}
+
+.price-disclaimer {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background-color: #fff3cd;
+  border-radius: 4px;
+  border-left: 3px solid #ffc107;
+}
+
+.price-disclaimer small {
+  color: #856404;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.seats-info {
+  font-size: 0.9rem;
+  color: #666;
+  background-color: #f8f9fa;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+}
+
+.flight-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.flight-segment {
+  flex: 1;
+}
+
+.flight-segment h4 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.segment-details {
+  margin-bottom: 1rem;
+}
+
+.segment-route {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.airport-time {
+  display: flex;
+  flex-direction: column;
+  min-width: 120px;
+}
+
+.airport-code {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.time {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+.flight-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  flex: 1;
+  min-width: 100px;
+}
+
+.carrier {
+  font-size: 0.9rem;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.duration {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.layover {
+  text-align: center;
+  color: #ff9800;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 0.5rem 0;
+  padding: 0.25rem 0.5rem;
+  background-color: #fff3e0;
+  border-radius: 4px;
+}
+
+.total-duration {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.return-segment {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 2px solid #f0f0f0;
+}
+
+.booking-links {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-top: 3px solid #007bff;
+  background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+  border-radius: 8px;
+}
+
+.booking-header {
+  margin-bottom: 1.25rem;
+}
+
+.booking-links h4 {
+  margin-bottom: 0.5rem;
+  color: #007bff;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.booking-subtitle {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.booking-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.booking-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  text-align: center;
+  border: 2px solid transparent;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.booking-button:hover::before {
+  left: 100%;
+}
+
+.booking-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.booking-button.google-flights {
+  background: linear-gradient(135deg, #4285f4 0%, #357ae8 100%);
+  color: white;
+}
+
+.booking-button.google-flights:hover {
+  background: linear-gradient(135deg, #357ae8 0%, #2968d8 100%);
+  border-color: #2968d8;
+}
+
+.booking-button.skyscanner {
+  background: linear-gradient(135deg, #00a698 0%, #008b7f 100%);
+  color: white;
+}
+
+.booking-button.skyscanner:hover {
+  background: linear-gradient(135deg, #008b7f 0%, #007066 100%);
+  border-color: #007066;
+}
+
+.booking-button.amadeus {
+  background: linear-gradient(135deg, #ff6900 0%, #e55a00 100%);
+  color: white;
+}
+
+.booking-button.amadeus:hover {
+  background: linear-gradient(135deg, #e55a00 0%, #cc4f00 100%);
+  border-color: #cc4f00;
+}
+
+.booking-button-disabled {
+  background-color: #e0e0e0 !important;
+  color: #999 !important;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.booking-button-disabled:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 768px) {
+  .segment-route {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .flight-info {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .booking-buttons {
+    flex-direction: column;
+  }
+
+  .booking-button {
+    width: 100%;
+  }
+}

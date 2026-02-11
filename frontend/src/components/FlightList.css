@@ -1,0 +1,49 @@
+.flight-list {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.results-header {
+  margin-bottom: 1.5rem;
+}
+
+.results-header h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.results-note {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.flights-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.loading,
+.error,
+.no-results {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.loading {
+  color: #007bff;
+  font-size: 1.1rem;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 1.1rem;
+}
+
+.no-results {
+  color: #666;
+  font-size: 1rem;
+}
